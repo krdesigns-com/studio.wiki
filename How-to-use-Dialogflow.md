@@ -1,6 +1,6 @@
 For those of you who would like to run Dialogflow I provide you with a sample code to help you to get started please be sure to choose V1 or V2:
 
-Just edit routes/botman.php
+Just edit **routes/botman.php**
 ```
 <?php
 use App\Http\Controllers\BotManController;
