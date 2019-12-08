@@ -18,7 +18,7 @@ $dialogflow = DialogflowV2::create('en')->listenForAction();
 //$dialogflow = Dialogflow::create('env(DF_TOKEN','en')->listenForAction(); //Please add this line into your .env DF_TOKEN=client access token
 $botman->middleware->received($dialogflow);
 
-$botman->hears('input.welcome|input.unknown', function (BotMan $bot)$
+$botman->hears('input.welcome|input.unknown', function (BotMan $bot) {
         $extras = $bot->getMessage()->getExtras();
         $apiReply = $extras['apiReply'];
         $apiAction = $extras['apiAction'];
